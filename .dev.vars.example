@@ -1,0 +1,7 @@
+# Copy this file to .dev.vars for local testing (never commit .dev.vars!)
+# For production on Cloudflare, set each with:
+#   npx wrangler secret put <NAME>
+
+TELEGRAM_BOT_TOKEN="your_botfather_token_here"
+TELEGRAM_WEBHOOK_SECRET="generate_a_long_random_string_here"
+ADMIN_CHAT_IDS="123456789"
