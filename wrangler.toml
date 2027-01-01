@@ -1,0 +1,13 @@
+name = "shop-status-bot"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+SHOP_NAME = "Shop_status_test"
+
+# Create this KV namespace once with:
+#   npx wrangler kv namespace create SALON_KV
+# Then replace the placeholder id below with the returned id.
+[[kv_namespaces]]
+binding = "SALON_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
